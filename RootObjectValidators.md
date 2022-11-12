@@ -1,7 +1,7 @@
 # RootObjectValidators
 RootObjectValidators are great for validating Unity objects such as ScriptableObjects, Materials and Components, as you only get a warning / error message for the object itself which is called the root. Unlike the ValueValidator referencing a root object inside another object will not throw an additional warning / error.
 
-## Currently Available RootObjectValidators
+## Table Of Contents
 - [Animation Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animationvalidator)
 - [Animator Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animatorvalidator)
 - [Canvas Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#canvasvalidator)
