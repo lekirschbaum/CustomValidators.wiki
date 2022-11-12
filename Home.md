@@ -2,7 +2,7 @@
 
 This is the documentation for custom validators for the Odin Validator tool in Unity.
 
-# Table Of Contents
+## Table Of Contents
 - [What Are CustomValidators?](https://github.com/lekirschbaum/CustomValidators/wiki/Home/#what-are-customvalidators)
 - [What Is Covered?](https://github.com/lekirschbaum/CustomValidators/wiki/Home/#what-is-covered)
 - [Getting Started](https://github.com/lekirschbaum/CustomValidators/wiki#getting-started)
