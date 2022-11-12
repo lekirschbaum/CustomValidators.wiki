@@ -20,3 +20,6 @@ Currently it mainly is useful for a general optimisation of UI in Unity.
 
 ## Getting Started
 To use this set of CustomValidators [Odin Inspector](https://odininspector.com) and [Odin Validator](https://odininspector.com/odin-validator) are required to be present in the project.
+
+## RootObjectValidators Documentation
+Click [here](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators) to read up about all validators of type RootObjectValidators.
