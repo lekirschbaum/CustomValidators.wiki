@@ -14,7 +14,7 @@ RootObjectValidators are great for validating Unity objects such as ScriptableOb
 
 ## Animation Validator
 ### How Does This Validator Work?
-The Animation Validator checks all objects, which are under a Canvas and have the [Animation](https://docs.unity3d.com/Manual/class-Animation.html) component attached. The fix disables the Animation component and suggests to use a Tweener like [Dotween](http://dotween.demigiant.com/index.php). Additionally it opens the website of Dotween in your browser so the user can get started right away. In the future I want to change it from enabling to destroying that component.
+The Animation Validator checks all [GameObjects](https://docs.unity3d.com/Manual/GameObjects.html), which are under a Canvas and have the [Animation](https://docs.unity3d.com/Manual/class-Animation.html) component attached. The fix disables the Animation component and suggests to use a Tweener like [Dotween](http://dotween.demigiant.com/index.php). Additionally it opens the website of Dotween in your browser so the user can get started right away. In the future I want to change it from enabling to destroying that component.
 ### Why Does This Improve Performance?
 Using Unitys Animators will dirty the canvas every frame, even if the value in the animation does not change. Therefore it reduces the redraw calls of the canvas.
 
