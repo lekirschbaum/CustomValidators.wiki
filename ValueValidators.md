@@ -12,6 +12,6 @@ If so, the fix changes the Sprite Mesh Type from Full-Rect to `Tight` and reimpo
 ### Why Does This Improve Performance?
 If the Mesh Type is `Full-Rect`, Unity will render the sprite as a full quad with transparent regions.
 Using the Mesh Type `Tight` will eliminate the transparent regions thus you render fewer pixel.
-To use this the image type must be set to `Simple` and the `Use sprite mesh` toggle must be enabled, which is covered by the [Image Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#imagevalidator).
+To use this the image type must be set to `Simple` and the `Use sprite mesh` toggle must be enabled, which is covered by the [Image Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#image-validator).
 
 > For more information about Sprite Mesh Types click [here](https://thegamedev.guru/unity-gpu-performance/sprites-full-rect-or-tight/).
