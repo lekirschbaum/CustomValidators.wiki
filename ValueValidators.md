@@ -1,5 +1,5 @@
 # ValueValidators
-ValueValidators target all values of the specified type, regardless of where they are used. They are great if you want to validate non-unity objects, such as strings, structs, or classes. Let's go trough an example to see how they work.
+ValueValidators target all values of the specified type, regardless of where they are used. They are great if you want to validate non-unity objects, such as strings, structs, or classes.
 
 ## Table Of Contents
 - [Texture2D Validator](https://github.com/lekirschbaum/CustomValidators/wiki/ValueValidators#texture2d-validator)
