@@ -2,15 +2,15 @@
 RootObjectValidators are great for validating Unity objects such as ScriptableObjects, Materials and Components, as you only get a warning / error message for the object itself which is called the root. Unlike the ValueValidator referencing a root object inside another object will not throw an additional warning / error.
 
 ## Table Of Contents
-- [Animation Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animationvalidator)
-- [Animator Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animatorvalidator)
-- [Canvas Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#canvasvalidator)
-- [Child Count Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#childcountvalidator)
-- [Image Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#imagevalidator)
-- [Outline Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#outlinevalidator)
-- [Shadow Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#shadowvalidator)
-- [Text (TMP) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#textmeshprouguivalidator)
-- [Text (Legacy) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#textvalidator)
+- [Animation Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animation-validator)
+- [Animator Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animator-validator)
+- [Canvas Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#canvas-validator)
+- [Child Count Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#childcount-validator)
+- [Image Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#image-validator)
+- [Outline Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#outline-validator)
+- [Shadow Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#shadow-validator)
+- [Text (TMP) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#textmeshprougui-validator)
+- [Text (Legacy) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#text-validator)
 
 ## Animation Validator
 ### How Does This Validator Work?
