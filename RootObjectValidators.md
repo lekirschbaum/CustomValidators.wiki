@@ -22,7 +22,7 @@ Using Unitys Animators will dirty the canvas every frame, even if the value in t
 
 ## Animator Validator
 ### How Does This Validator Work?
-The Animator Validator checks all objects, which are under a Canvas and have the [Animator](https://docs.unity3d.com/Manual/class-Animator.html) component attached. The fix disables the Animator component and suggests to use a Tweener like [Dotween](http://dotween.demigiant.com/index.php). Additionally it opens the website of Dotween in your browser so the user can get started right away. In the future I want to change it from enabling to destroying that component.
+The Animator Validator checks all [GameObjects](https://docs.unity3d.com/Manual/GameObjects.html), which are under a Canvas and have the [Animator](https://docs.unity3d.com/Manual/class-Animator.html) component attached. The fix disables the Animator component and suggests to use a Tweener like [Dotween](http://dotween.demigiant.com/index.php). Additionally it opens the website of Dotween in your browser so the user can get started right away. In the future I want to change it from enabling to destroying that component.
 ### Why Does This Improve Performance?
 Using Unitys Animators will dirty the canvas every frame, even if the value in the animation does not change. Therefore it reduces the redraw calls of the canvas.
 
@@ -30,7 +30,7 @@ Using Unitys Animators will dirty the canvas every frame, even if the value in t
 
 ## Canvas Validator
 ### How Does This Validator Work?
-The Canvas Validator checks all objects, which have the [Canvas](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/UICanvas.html) component attached. It checks if the `Pixel Perfect` feature is enabled and if the Camera field is 
+The Canvas Validator checks all [GameObjects](https://docs.unity3d.com/Manual/GameObjects.html), which have the [Canvas](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/UICanvas.html) component attached. It checks if the `Pixel Perfect` feature is enabled and if the Camera field is 
 empty. The fix will disable the `Pixel Perfect` feature and the user can assign a Camera to the Canvas in the Validator window.
 ### Why Does This Improve Performance?
 By having `Pixel Perfect` enabled the Canvas rebuilds all the time and leaving the Camera field empty will cause Unity to call `Camera.main`, which is heavily taxing
