@@ -5,7 +5,7 @@ RootObjectValidators are great for validating Unity objects such as ScriptableOb
 - [Animation Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animation-validator)
 - [Animator Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animator-validator)
 - [Canvas Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#canvas-validator)
-- [Child Count Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#childcount-validator)
+- [Child Count Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#child-count-validator)
 - [Image Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#image-validator)
 - [Outline Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#outline-validator)
 - [Shadow Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#shadow-validator)
