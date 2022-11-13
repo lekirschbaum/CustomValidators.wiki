@@ -3,7 +3,7 @@ ValueValidators target all values of the specified type, regardless of where the
 
 ## Table Of Contents
 - [Texture2D Validator](https://github.com/lekirschbaum/CustomValidators/wiki/ValueValidators#texture2d-validator)
-- [Camera.main Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animatorvalidator)
+- [Camera.main Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#animatorvalidator) - **CURRENTLY NOT WORKING!**
 
 ## Texture2D Validator
 ### How Does This Validator Work?
@@ -16,7 +16,7 @@ To use this the image type must be set to `Simple` and the `Use sprite mesh` tog
 
 > For more information about Sprite Mesh Types click [here](https://thegamedev.guru/unity-gpu-performance/sprites-full-rect-or-tight/).
 
-## Camera.main Validator
+## Camera.main Validator - **CURRENTLY NOT WORKING!**
 ### How Does This Validator Work?
 The Camera.main Validator checks all assets, that end with `.cs` and reads the code line by line if `Camera.main` is used and checks all [GameObjects](https://docs.unity3d.com/Manual/GameObjects.html) in the currently active scene that have
 a script attached which is uses `Camera.main`.
