@@ -7,7 +7,7 @@ This is the documentation for custom validators for the Odin Validator tool in U
 - [What Is Covered?](https://github.com/lekirschbaum/CustomValidators/wiki/Home/#what-is-covered)
 - [Getting Started](https://github.com/lekirschbaum/CustomValidators/wiki#getting-started)
 - [RootObjectValidators](https://github.com/lekirschbaum/CustomValidators/wiki#rootobjectvalidators)
-- [ValueValidator](https://github.com/lekirschbaum/CustomValidators/wiki/#valuevalidators)
+- [ValueValidators](https://github.com/lekirschbaum/CustomValidators/wiki/#valuevalidators)
 
 ## What Are CustomValidators?
 In your project you probably have faced many minor issues that need a certain checkbox to be ticked or an object having an empty field. These CustomValidators are helping you to resolve issues like these with a one click fix and can save you dozens of time and clicks. The Odin Validator scans your entire project or just the currently open scene and gives you feedback based on the enabled valdiators and their respective severity that the user can edit to his liking.
