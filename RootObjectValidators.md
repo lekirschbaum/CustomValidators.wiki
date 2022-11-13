@@ -9,7 +9,7 @@ RootObjectValidators are great for validating Unity objects such as ScriptableOb
 - [Image Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#image-validator)
 - [Outline Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#outline-validator)
 - [Shadow Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#shadow-validator)
-- [Text (TMP) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#text-mesh-prougui-validator)
+- [Text (TMP) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#text-tmp-validator)
 - [Text (Legacy) Validator](https://github.com/lekirschbaum/CustomValidators/wiki/RootObjectValidators#text-validator)
 
 ## Animation Validator
